@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sembako cihuy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">Sembako Jaya</div>
+
+  <ul class="nav-links" id="navLinks">
+    <li>Beranda</li>
+    <li>Produk</li>
+    <li>Chat</li>
+  </ul>
+
+  <div class="hamburger" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<header class="hero">
+  <h1>Toko Sembako Lengkap & Terpercaya</h1>
+  <p>Belanja kebutuhan pokok & tanya stok lewat chatbot.</p>
+  <button id="openChat">Chat Sekarang</button>
+</header>
+
+<main class="container">
+  <section class="info">
+    <h2>Tentang Kami</h2>
+    <p>
+      Sembako Jaya menyediakan beras, minyak, gula,
+      telur, mie instan, dan kebutuhan harian lainnya
+      dengan harga terjangkau.
+    </p>
+  </section>
+
+  <!-- CHATBOT -->
+  <section class="chatbox" id="chatbot">
+    <div class="chat-header">Chat Sembako Jaya</div>
+
+    <div class="chat-messages" id="chatMessages">
+      <div class="bot">Halo 👋 Ada yang bisa kami bantu?</div>
+    </div>
+
+   
+ <div class="chat-input">
+      <input id="messageInput" placeholder="Tanya harga / stok..." />
+      <button id="sendBtn">Kirim</button>
+    </div>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
